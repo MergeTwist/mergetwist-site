@@ -6,96 +6,96 @@
     {
      "id": "window",
      "path": "window/",
-     "size": 9560922,
-     "sha256": "4b25b87bf196e1bdda8dc93f8af8bb06a9be6b55121b173fa489d9e034f6bab6",
+     "size": 9223003,
+     "sha256": "8d3c2c1b4d488466cdd1b9b0a021f60209a1b4c3e60bb45c563294fbf6c4c1f8",
      "urls": [
-      "https://cdn.mergetwist.com/s1/window.aar?v=4b25b87bf196"
+      "https://cdn.mergetwist.com/s1/window.aar?v=8d3c2c1b4d48"
      ],
      "rest": {
-      "size": 31677140,
-      "sha256": "525a7731bdeb252dc8614202608ba57f1295ea9b9c2b542d9469067421daa235",
+      "size": 31938146,
+      "sha256": "f2bf0e63ed2a2c3843417005868bb166d464405f57fff069cfad0e2abf681e17",
       "urls": [
-       "https://cdn.mergetwist.com/s1/window-rest.aar?v=525a7731bdeb"
+       "https://cdn.mergetwist.com/s1/window-rest.aar?v=f2bf0e63ed2a"
       ]
      }
     },
     {
      "id": "signal",
      "path": "signal/",
-     "size": 8923882,
-     "sha256": "0861e43d970197356d72c2ada75238fe9c223cf176d460e14f4f5a579b38ba4d",
+     "size": 8923853,
+     "sha256": "a0fa04ac6a81982ebd2373f3e22963452ccec4318588b4e50f649b8a30dbf0ed",
      "urls": [
-      "https://cdn.mergetwist.com/s1/signal.aar?v=0861e43d9701"
+      "https://cdn.mergetwist.com/s1/signal.aar?v=a0fa04ac6a81"
      ],
      "rest": {
-      "size": 39685667,
-      "sha256": "9d68b6a65a956b974441c4c07965f3ad0e8dba8de257516306498331a9307308",
+      "size": 39687017,
+      "sha256": "45ef52bb7981422dc3a1f3df48bb10fb82aae2555fcefb4699e385039b7997c8",
       "urls": [
-       "https://cdn.mergetwist.com/s1/signal-rest.aar?v=9d68b6a65a95"
+       "https://cdn.mergetwist.com/s1/signal-rest.aar?v=45ef52bb7981"
       ]
      }
     },
     {
      "id": "angel",
      "path": "angel/",
-     "size": 7920910,
-     "sha256": "cb70a39121453e91adcaa3ac7890aa734ebbbc80395070a7bb46e5dd3d09aa80",
+     "size": 7936567,
+     "sha256": "73de097cecca04406b1fcb684ef9ee1760094ad5b824192a3a6473d09758e0bc",
      "urls": [
-      "https://cdn.mergetwist.com/s1/angel.aar?v=cb70a3912145"
+      "https://cdn.mergetwist.com/s1/angel.aar?v=73de097cecca"
      ],
      "rest": {
-      "size": 30032575,
-      "sha256": "ca7f0c755ab01403ddc59c256ae487be01857dfa10bb827552591c73621a5f86",
+      "size": 30211461,
+      "sha256": "0b972c4adff06c5d56ee8c546d09ca08662345724b5b111785096830a62d6603",
       "urls": [
-       "https://cdn.mergetwist.com/s1/angel-rest.aar?v=ca7f0c755ab0"
+       "https://cdn.mergetwist.com/s1/angel-rest.aar?v=0b972c4adff0"
       ]
      }
     },
     {
      "id": "balls",
      "path": "balls/",
-     "size": 9770193,
-     "sha256": "27803519847633f12d3a985c487ea6edc6a236c0448ef3e23dd408e1b41755f4",
+     "size": 9770675,
+     "sha256": "d260c3e568c4334c124b8c3475456fa7ab399fac4fabc1303616f12b233589f3",
      "urls": [
-      "https://cdn.mergetwist.com/s1/balls.aar?v=278035198476"
+      "https://cdn.mergetwist.com/s1/balls.aar?v=d260c3e568c4"
      ],
      "rest": {
-      "size": 32798002,
-      "sha256": "66c358dc85b09b49fb7a62e1cc395f703e1715f0519b771c622e42238e38634b",
+      "size": 32873279,
+      "sha256": "c8380bc47f6f5f056f7b761a882c76f2929bf7b57398a57f62c011dbb50a6fc0",
       "urls": [
-       "https://cdn.mergetwist.com/s1/balls-rest.aar?v=66c358dc85b0"
+       "https://cdn.mergetwist.com/s1/balls-rest.aar?v=c8380bc47f6f"
       ]
      }
     },
     {
      "id": "seam",
      "path": "seam/",
-     "size": 9406325,
-     "sha256": "0687ad2a9e19cb10fddd3c99c1628b5a96658fe4560a0464af092612a6a4dbb9",
+     "size": 9430982,
+     "sha256": "56d4ce4a04cc0eb940e1e818bd6648149175264064826ff41a60baddeef193bf",
      "urls": [
-      "https://cdn.mergetwist.com/s1/seam.aar?v=0687ad2a9e19"
+      "https://cdn.mergetwist.com/s1/seam.aar?v=56d4ce4a04cc"
      ],
      "rest": {
-      "size": 46413893,
-      "sha256": "afd211d40e3a147685d3c58d1e973108e9036afab772809482ea34d61a99ec9c",
+      "size": 46569651,
+      "sha256": "8f4f456bfd45efde4d5bfb4a4b6ebd2816f1839a6cc0f15adef45a2d1a35fb26",
       "urls": [
-       "https://cdn.mergetwist.com/s1/seam-rest.aar?v=afd211d40e3a"
+       "https://cdn.mergetwist.com/s1/seam-rest.aar?v=8f4f456bfd45"
       ]
      }
     },
     {
      "id": "rice",
      "path": "rice/",
-     "size": 8081365,
-     "sha256": "423dbce032eed22a1033fbcb6590a9e9ba2bedfb9783e93a6613a4288add2964",
+     "size": 8088360,
+     "sha256": "3c8dc591d5d287a649cd5c3343e8146e584a0cee4e6cada05876bc52356fc36f",
      "urls": [
-      "https://cdn.mergetwist.com/s1/rice.aar?v=423dbce032ee"
+      "https://cdn.mergetwist.com/s1/rice.aar?v=3c8dc591d5d2"
      ],
      "rest": {
-      "size": 36367042,
-      "sha256": "1ce338989781755191dccba072dec03184a50a69f4319c52153a823cdc232cd4",
+      "size": 36385289,
+      "sha256": "93d7bdcd6ac94ba3c028128d6590bd6b5af17a69bb1ba959d0dd3d9948574f63",
       "urls": [
-       "https://cdn.mergetwist.com/s1/rice-rest.aar?v=1ce338989781"
+       "https://cdn.mergetwist.com/s1/rice-rest.aar?v=93d7bdcd6ac9"
       ]
      }
     },
@@ -131,48 +131,48 @@
     {
      "id": "s2test-signal",
      "path": "signal/",
-     "size": 8923882,
-     "sha256": "0861e43d970197356d72c2ada75238fe9c223cf176d460e14f4f5a579b38ba4d",
+     "size": 8923853,
+     "sha256": "a0fa04ac6a81982ebd2373f3e22963452ccec4318588b4e50f649b8a30dbf0ed",
      "urls": [
-      "https://cdn.mergetwist.com/s1/signal.aar?v=0861e43d9701"
+      "https://cdn.mergetwist.com/s1/signal.aar?v=a0fa04ac6a81"
      ],
      "rest": {
-      "size": 39685667,
-      "sha256": "9d68b6a65a956b974441c4c07965f3ad0e8dba8de257516306498331a9307308",
+      "size": 39687017,
+      "sha256": "45ef52bb7981422dc3a1f3df48bb10fb82aae2555fcefb4699e385039b7997c8",
       "urls": [
-       "https://cdn.mergetwist.com/s1/signal-rest.aar?v=9d68b6a65a95"
+       "https://cdn.mergetwist.com/s1/signal-rest.aar?v=45ef52bb7981"
       ]
      }
     },
     {
      "id": "s2test-seam",
      "path": "seam/",
-     "size": 9406325,
-     "sha256": "0687ad2a9e19cb10fddd3c99c1628b5a96658fe4560a0464af092612a6a4dbb9",
+     "size": 9430982,
+     "sha256": "56d4ce4a04cc0eb940e1e818bd6648149175264064826ff41a60baddeef193bf",
      "urls": [
-      "https://cdn.mergetwist.com/s1/seam.aar?v=0687ad2a9e19"
+      "https://cdn.mergetwist.com/s1/seam.aar?v=56d4ce4a04cc"
      ],
      "rest": {
-      "size": 46413893,
-      "sha256": "afd211d40e3a147685d3c58d1e973108e9036afab772809482ea34d61a99ec9c",
+      "size": 46569651,
+      "sha256": "8f4f456bfd45efde4d5bfb4a4b6ebd2816f1839a6cc0f15adef45a2d1a35fb26",
       "urls": [
-       "https://cdn.mergetwist.com/s1/seam-rest.aar?v=afd211d40e3a"
+       "https://cdn.mergetwist.com/s1/seam-rest.aar?v=8f4f456bfd45"
       ]
      }
     },
     {
      "id": "s2test-rice",
      "path": "rice/",
-     "size": 8081365,
-     "sha256": "423dbce032eed22a1033fbcb6590a9e9ba2bedfb9783e93a6613a4288add2964",
+     "size": 8088360,
+     "sha256": "3c8dc591d5d287a649cd5c3343e8146e584a0cee4e6cada05876bc52356fc36f",
      "urls": [
-      "https://cdn.mergetwist.com/s1/rice.aar?v=423dbce032ee"
+      "https://cdn.mergetwist.com/s1/rice.aar?v=3c8dc591d5d2"
      ],
      "rest": {
-      "size": 36367042,
-      "sha256": "1ce338989781755191dccba072dec03184a50a69f4319c52153a823cdc232cd4",
+      "size": 36385289,
+      "sha256": "93d7bdcd6ac94ba3c028128d6590bd6b5af17a69bb1ba959d0dd3d9948574f63",
       "urls": [
-       "https://cdn.mergetwist.com/s1/rice-rest.aar?v=1ce338989781"
+       "https://cdn.mergetwist.com/s1/rice-rest.aar?v=93d7bdcd6ac9"
       ]
      }
     }
@@ -209,16 +209,16 @@
     {
      "id": "s3test-window",
      "path": "window/",
-     "size": 9560922,
-     "sha256": "4b25b87bf196e1bdda8dc93f8af8bb06a9be6b55121b173fa489d9e034f6bab6",
+     "size": 9223003,
+     "sha256": "8d3c2c1b4d488466cdd1b9b0a021f60209a1b4c3e60bb45c563294fbf6c4c1f8",
      "urls": [
-      "https://cdn.mergetwist.com/s1/window.aar?v=4b25b87bf196"
+      "https://cdn.mergetwist.com/s1/window.aar?v=8d3c2c1b4d48"
      ],
      "rest": {
-      "size": 31677140,
-      "sha256": "525a7731bdeb252dc8614202608ba57f1295ea9b9c2b542d9469067421daa235",
+      "size": 31938146,
+      "sha256": "f2bf0e63ed2a2c3843417005868bb166d464405f57fff069cfad0e2abf681e17",
       "urls": [
-       "https://cdn.mergetwist.com/s1/window-rest.aar?v=525a7731bdeb"
+       "https://cdn.mergetwist.com/s1/window-rest.aar?v=f2bf0e63ed2a"
       ]
      }
     }
