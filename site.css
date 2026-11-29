@@ -150,3 +150,11 @@ section{position:relative}.stories,.play{padding:130px 0 90px}
 .card .poster{box-shadow:0 20px 60px #000a,inset 0 0 0 1px #c9a24e33}.cell.sel{box-shadow:0 0 12px #ecd38f55}
 .demo-phone{border-color:#c9a24e33}.phone{box-shadow:0 50px 100px #000d,inset 0 0 0 1px #c9a24e30}
 .hero::before{background:radial-gradient(ellipse at 70% 50%,#2c403433 0,#0b0e0cb3 70%),linear-gradient(#0b0e0c00 60%,var(--bg))}
+/* Страница для прессы */
+.press .facts{display:grid;grid-template-columns:max-content 1fr;gap:8px 24px;margin:28px 0}.press .facts dt{color:var(--muted)}.press .facts dd{margin:0;color:var(--ink)}
+.press .btn{display:inline-block;padding:12px 20px;border-radius:999px;background:var(--ink);color:#0b0e0c;font-weight:600;text-decoration:none;margin:0 8px 8px 0}.press .btn.ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
+.press .note{color:var(--muted);font-size:14px}.press video{width:100%;max-width:340px;border-radius:18px;display:block}
+.press .covers{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}.press .covers img,.press .shots img,.press .art img{width:100%;height:auto;display:block;border-radius:12px}
+.press figure{margin:0}.press figcaption{display:flex;flex-direction:column;font-size:14px;margin-top:8px}.press figcaption span{color:var(--muted)}
+.press .shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}.press .shots img.ipad{grid-column:span 2}.press .art{display:grid;gap:14px}
+@media (max-width:600px){.press .facts{grid-template-columns:1fr;gap:2px}.press .facts dd{margin-bottom:10px}}
