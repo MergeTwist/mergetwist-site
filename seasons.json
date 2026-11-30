@@ -6,112 +6,112 @@
     {
      "id": "window",
      "path": "window/",
-     "size": 9223003,
-     "sha256": "8d3c2c1b4d488466cdd1b9b0a021f60209a1b4c3e60bb45c563294fbf6c4c1f8",
+     "size": 8886885,
+     "sha256": "7700f7ad1bb1ef8d2f97e4c294d67bf7f7c3035ccfe3edd1e5b92dc28393fff6",
      "urls": [
-      "https://cdn.mergetwist.com/s1/window.aar?v=8d3c2c1b4d48"
+      "https://cdn.mergetwist.com/s1/window.aar?v=7700f7ad1bb1"
      ],
      "rest": {
-      "size": 31938146,
-      "sha256": "f2bf0e63ed2a2c3843417005868bb166d464405f57fff069cfad0e2abf681e17",
+      "size": 35026030,
+      "sha256": "efa1065fdb7c4a3493a33132fab1d1a4fccabb8e0561e210a56ca78d34919ac0",
       "urls": [
-       "https://cdn.mergetwist.com/s1/window-rest.aar?v=f2bf0e63ed2a"
+       "https://cdn.mergetwist.com/s1/window-rest.aar?v=efa1065fdb7c"
       ]
      }
     },
     {
      "id": "signal",
      "path": "signal/",
-     "size": 8923853,
-     "sha256": "a0fa04ac6a81982ebd2373f3e22963452ccec4318588b4e50f649b8a30dbf0ed",
+     "size": 9077254,
+     "sha256": "aefa7d386d7ce523422a95454c082ab0b3004e2cb10716def36d7348ea5d0217",
      "urls": [
-      "https://cdn.mergetwist.com/s1/signal.aar?v=a0fa04ac6a81"
+      "https://cdn.mergetwist.com/s1/signal.aar?v=aefa7d386d7c"
      ],
      "rest": {
-      "size": 39687017,
-      "sha256": "45ef52bb7981422dc3a1f3df48bb10fb82aae2555fcefb4699e385039b7997c8",
+      "size": 45691418,
+      "sha256": "f278102a2431cfaedf2ad5448c54551a868c457cfad3a80c57f0b5d7636b0dde",
       "urls": [
-       "https://cdn.mergetwist.com/s1/signal-rest.aar?v=45ef52bb7981"
+       "https://cdn.mergetwist.com/s1/signal-rest.aar?v=f278102a2431"
       ]
      }
     },
     {
      "id": "angel",
      "path": "angel/",
-     "size": 7936567,
-     "sha256": "73de097cecca04406b1fcb684ef9ee1760094ad5b824192a3a6473d09758e0bc",
+     "size": 8071005,
+     "sha256": "ab6c15d1b989eb44709f600186e0df03938a0d017a6eeba6b6636bc7e49b18ef",
      "urls": [
-      "https://cdn.mergetwist.com/s1/angel.aar?v=73de097cecca"
+      "https://cdn.mergetwist.com/s1/angel.aar?v=ab6c15d1b989"
      ],
      "rest": {
-      "size": 30211461,
-      "sha256": "0b972c4adff06c5d56ee8c546d09ca08662345724b5b111785096830a62d6603",
+      "size": 34212331,
+      "sha256": "a71d9ecdfbc2b8d299ea1374cf6c84ffae9bda78af95e3a6549733f00a1e3bb0",
       "urls": [
-       "https://cdn.mergetwist.com/s1/angel-rest.aar?v=0b972c4adff0"
+       "https://cdn.mergetwist.com/s1/angel-rest.aar?v=a71d9ecdfbc2"
       ]
      }
     },
     {
      "id": "balls",
      "path": "balls/",
-     "size": 9770675,
-     "sha256": "d260c3e568c4334c124b8c3475456fa7ab399fac4fabc1303616f12b233589f3",
+     "size": 9944551,
+     "sha256": "68822eb5ec0c36c21d68dca969b39f446e6859ad0cfa4bd5385a331447c1906b",
      "urls": [
-      "https://cdn.mergetwist.com/s1/balls.aar?v=d260c3e568c4"
+      "https://cdn.mergetwist.com/s1/balls.aar?v=68822eb5ec0c"
      ],
      "rest": {
-      "size": 32873279,
-      "sha256": "c8380bc47f6f5f056f7b761a882c76f2929bf7b57398a57f62c011dbb50a6fc0",
+      "size": 38408680,
+      "sha256": "2bcf5f51f8242cd30787d6789d97151302d02c580d226b07aa3fadb7c8f24510",
       "urls": [
-       "https://cdn.mergetwist.com/s1/balls-rest.aar?v=c8380bc47f6f"
+       "https://cdn.mergetwist.com/s1/balls-rest.aar?v=2bcf5f51f824"
       ]
      }
     },
     {
      "id": "seam",
      "path": "seam/",
-     "size": 9430982,
-     "sha256": "56d4ce4a04cc0eb940e1e818bd6648149175264064826ff41a60baddeef193bf",
+     "size": 9626749,
+     "sha256": "72e0ce3ec6392515f212db9bfd8c6e4fbc008a2ba8c84d85eb0252ce99d5a2f3",
      "urls": [
-      "https://cdn.mergetwist.com/s1/seam.aar?v=56d4ce4a04cc"
+      "https://cdn.mergetwist.com/s1/seam.aar?v=72e0ce3ec639"
      ],
      "rest": {
-      "size": 46569651,
-      "sha256": "8f4f456bfd45efde4d5bfb4a4b6ebd2816f1839a6cc0f15adef45a2d1a35fb26",
+      "size": 50951430,
+      "sha256": "14c83c26904ba61c1795c0a872b028a7aeebc19d2e070ee62b6511778adf21a3",
       "urls": [
-       "https://cdn.mergetwist.com/s1/seam-rest.aar?v=8f4f456bfd45"
+       "https://cdn.mergetwist.com/s1/seam-rest.aar?v=14c83c26904b"
       ]
      }
     },
     {
      "id": "rice",
      "path": "rice/",
-     "size": 8088360,
-     "sha256": "3c8dc591d5d287a649cd5c3343e8146e584a0cee4e6cada05876bc52356fc36f",
+     "size": 8064545,
+     "sha256": "86dcfa298c686857bf68fd7d53ebebf46e79af04beeb85b16583a4a056c5d6f3",
      "urls": [
-      "https://cdn.mergetwist.com/s1/rice.aar?v=3c8dc591d5d2"
+      "https://cdn.mergetwist.com/s1/rice.aar?v=86dcfa298c68"
      ],
      "rest": {
-      "size": 36385289,
-      "sha256": "93d7bdcd6ac94ba3c028128d6590bd6b5af17a69bb1ba959d0dd3d9948574f63",
+      "size": 38247232,
+      "sha256": "c54fccd4c9bb0c938ee3bf6a85e22bdded7a78668d0753a6fdfb1b31faf29842",
       "urls": [
-       "https://cdn.mergetwist.com/s1/rice-rest.aar?v=93d7bdcd6ac9"
+       "https://cdn.mergetwist.com/s1/rice-rest.aar?v=c54fccd4c9bb"
       ]
      }
     },
     {
      "id": "sixth",
      "path": "sixth/",
-     "size": 9041274,
-     "sha256": "24ae6516051da6f68e9842d5ec642a422d3f510fe765280e4dbafe7005cdc560",
+     "size": 9035837,
+     "sha256": "4082862fcee3ffbdf5c8334eb089dc9252461b6b150f758c47ee2bdf3a5ea98f",
      "urls": [
-      "https://cdn.mergetwist.com/s1/sixth.aar?v=24ae6516051d"
+      "https://cdn.mergetwist.com/s1/sixth.aar?v=4082862fcee3"
      ],
      "rest": {
-      "size": 33282334,
-      "sha256": "991cece61e1fe34e59d1e437364de69ae26165777884c585164c85beda4f810a",
+      "size": 37576248,
+      "sha256": "b907c00e068d5e2de53455c0fba4f40cf4b859a703031193d23932a14e2e8a4e",
       "urls": [
-       "https://cdn.mergetwist.com/s1/sixth-rest.aar?v=991cece61e1f"
+       "https://cdn.mergetwist.com/s1/sixth-rest.aar?v=b907c00e068d"
       ]
      }
     }
