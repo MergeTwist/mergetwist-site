@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["P7JQ2Q3WW8.io.github.njall1.sixthgift"],
+        "components": [
+          { "/": "/story/*", "comment": "каталог с карточкой истории" }
+        ]
+      }
+    ]
+  }
+}
